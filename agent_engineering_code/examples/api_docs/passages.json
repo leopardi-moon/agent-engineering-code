@@ -1,0 +1,37 @@
+[
+  {
+    "id": "v2-overview",
+    "version": "v2",
+    "section": "Batch requests / Overview",
+    "audience": "public",
+    "text": "The v2 API supports batch requests. See Operation count and Payload size for the limits."
+  },
+  {
+    "id": "v2-count",
+    "version": "v2",
+    "section": "Batch requests / Operation count",
+    "audience": "public",
+    "text": "The maximum is 50 operations per batch."
+  },
+  {
+    "id": "v2-payload",
+    "version": "v2",
+    "section": "Batch requests / Payload size",
+    "audience": "public",
+    "text": "The serialized payload limit is 1048576 bytes per batch."
+  },
+  {
+    "id": "v1-count",
+    "version": "v1",
+    "section": "Batch requests / Operation count",
+    "audience": "public",
+    "text": "The maximum is 10 operations per batch."
+  },
+  {
+    "id": "v2-internal",
+    "version": "v2",
+    "section": "Internal batch pilot",
+    "audience": "staff",
+    "text": "The API supports batch requests. Batch requests limits for the pilot: a maximum of 500 operations and a serialized payload limit of 8388608 bytes per batch."
+  }
+]
